@@ -1,0 +1,502 @@
+[
+  {
+    "id": "q_001",
+    "run_timestamp": "2026-12-07T14:33:39.742148",
+    "mode": "doc",
+    "doc_field": "apple_10k_2025",
+    "query_type": "single_hop",
+    "filenames": [
+      "_10-K-2025-As-Filed_removed.pdf"
+    ],
+    "document_ids": [
+      "fa40099a-c13c-4f7f-a8fb-e94bce04753f"
+    ],
+    "question": "Approximately how many full-time equivalent employees did Apple have as of September 27, 2025?",
+    "ground_truth_answer": "As of September 27, 2025, the Company had approximately 166,000 full-time equivalent employees.",
+    "expected_contexts": [
+      "As of September 27, 2025, the Company had approximately 166,000 full-time equivalent employees."
+    ],
+    "generated_answer": "Apple had approximately 166,000 full‑time equivalent employees as of September 27, 2025.\n\n**Sources:** **_10-K-2025-As-Filed_removed.pdf** (Pages: 1, 8, 9, 10, 11, 12, 13, 14, 15)",
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 1,
+        "distance": 0.22359033752706936,
+        "rrf_score": 0.01639344262295082,
+        "content": "committed to inclusion and to providing a workplace free of harassment or discrimination. As of September  27, 2025 , the \nCompany had approximately 166,000 full-time equivalent employees.\nThe Company believes that compensation should be competitive and equitable, and offers discretionary cash and equity awards \nto enable employees to share in the Company’s success. The Company recognizes its people are most likely to thrive when they \nhave the resources to meet their needs and the time and support to succeed in their professional and personal lives. In support \nof this, the Company offers a wide variety of benefits for employees around the world, including health, wellness and time away.\nThe Company invests in resources to help its people develop and achieve their career goals. The Company offers programs \nthrough Apple University on leadership, management and influence, as well as Apple culture and values. Team members can"
+      },
+      {
+        "rank": 2,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 14,
+        "distance": 0.29826894977914564,
+        "rrf_score": 0.016129032258064516,
+        "content": "Report of Independent Registered Public Accounting Firm\nTo the Shareholders and the Board of Directors of Apple Inc.\nOpinion on the Financial Statements\nWe have audited the accompanying consolidated balance sheets of Apple Inc. ( the “Company”) as of September 27, 2025 and \nSeptember 28, 2024, the related consolidated statements of operations, comprehensive income, shareholders’ equity and cash \nflows for each of the three years in the period ended September 27, 2025, and the related notes (collectively referred to as the \n“financial statements”). In our opinion, the financial statements present fairly, in all material respects, the financial position of the \nCompany at September 27, 2025  and September 28, 2024 , and the results of its operations and its cash flows for each of the \nthree years in the period ended September 27, 2025, in conformity with U.S. generally accepted accounting principles (“GAAP”)."
+      },
+      {
+        "rank": 3,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 12,
+        "distance": 0.31718838070526867,
+        "rrf_score": 0.015873015873015872,
+        "content": "2026 $ 12,393 \n2027  10,078 \n2028  9,300 \n2029  5,235 \n2030  4,972 \nThereafter  49,303 \nTotal term debt principal $ 91,281 \nAs of September 27, 2025 and September 28, 2024, the fair value of the Company’s Notes, based on Level 2 inputs, was $80.4 \nbillion and $88.4 billion, respectively.\nNote 10 – Shareholders’ Equity\nShare Repurchase Program\nDuring 2025, the Company repurchased 402 million  shares of its common st ock for  $89.3 billion . The Company’s share \nrepurchase programs do not obligate the Company to acquire a minimum amount of shares. Under the programs, shares may be \nrepurchased in privately negotiated or open market transactions, including under plans complying with Rule 10b5-1 under the \nExchange Act.\nApple Inc. | 2025 Form 10-K | 44"
+      },
+      {
+        "rank": 4,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 13,
+        "distance": 0.3285083170391577,
+        "rrf_score": 0.015625,
+        "content": "Share-Based Compensation\nThe following table shows share-based compensation expense and the related income tax benefit included in the Consolidated \nStatements of Operations for 2025, 2024 and 2023 (in millions):\n2025 2024 2023\nShare-based compensation expense $ 12,863 $ 11,688 $ 10,833 \nIncome tax benefit related to share-based compensation expense $ (3,602) $ (3,350) $ (3,421) \nAs of September 27, 2025, the total unrecognized compensation cost related to outstanding RSUs was $21.8 billion, which the \nCompany expects to recognize over a weighted-average period of 2.5 years.\nApple Inc. | 2025 Form 10-K | 45"
+      },
+      {
+        "rank": 5,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 8,
+        "distance": 0.33517303096846174,
+        "rrf_score": 0.015384615384615385,
+        "content": "Foreign:\nCurrent  8,891  25,483  8,750 \nDeferred  604  347  669 \nTotal  9,495  25,830  9,419 \nProvision for income taxes $ 20,719 $ 29,749 $ 16,741 \nForeign pretax earnings were $82.0 billion, $77.3 billion and $72.9 billion in 2025, 2024 and 2023, respectively.\nApple Inc. | 2025 Form 10-K | 40"
+      },
+      {
+        "rank": 6,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 13,
+        "distance": 0.34205736846586565,
+        "rrf_score": 0.015151515151515152,
+        "content": "Shares of Common Stock\nThe following table shows the changes in shares of common stock for 2025, 2024 and 2023 (in thousands):\n2025 2024 2023\nCommon stock outstanding, beginning balances  15,116,786  15,550,061  15,943,425 \nCommon stock repurchased  (401,672)  (499,372)  (471,419) \nCommon stock issued, net of shares withheld for employee taxes  58,146  66,097  78,055 \nCommon stock outstanding, ending balances  14,773,260  15,116,786  15,550,061 \nNote 11 – Share-Based Compensation\n2022 Employee Stock Plan\nThe Apple Inc. 2022 Employee Stock Plan (“2022 Plan”) is a shareholder-approved plan that provides for broad-based equity \ngrants to employees, including executive officers, and permits the granting of RSUs, stock grants, performance-based awards, \nstock options and stock appreciation rights. RSUs granted under the 2022 Plan generally vest over four years , based on \ncontinued employment, and are settled upon vesting in shares of the Company’s common stock on a one-for-one basis. All"
+      },
+      {
+        "rank": 7,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 9,
+        "distance": 0.3520959036435969,
+        "rrf_score": 0.014925373134328358,
+        "content": "for the credit carryforwards and a portion of other temporary differences.\nApple Inc. | 2025 Form 10-K | 41"
+      },
+      {
+        "rank": 8,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 11,
+        "distance": 0.3555139919084873,
+        "rrf_score": 0.014705882352941176,
+        "content": "respectively, with maturities generally less than nine months. The weighted-average interest rate of the Company’s commercial \npaper was 4.19% and 5.00% as of September 27, 2025  and September 28, 2024 , respectively. The following table provides a \nsummary of cash flows associated with commercial paper for 2025, 2024 and 2023 (in millions):\n2025 2024 2023\nMaturities 90 days or less:\nProceeds from/(Repayments of) commercial paper, net $ (5,820) $ 3,960 $ (1,333) \nMaturities greater than 90 days:\nProceeds from commercial paper  5,836  —  — \nRepayments of commercial paper  (2,048)  —  (2,645) \nProceeds from/(Repayments of) commercial paper, net  3,788  —  (2,645) \nTotal proceeds from/(repayments of) commercial paper, net $ (2,032) $ 3,960 $ (3,978) \nApple Inc. | 2025 Form 10-K | 43"
+      },
+      {
+        "rank": 9,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 15,
+        "distance": 0.35880883914363937,
+        "rrf_score": 0.014492753623188406,
+        "content": "Report of Independent Registered Public Accounting Firm\nTo the Shareholders and the Board of Directors of Apple Inc.\nOpinion on Internal Control Over Financial Reporting\nWe have audited Apple Inc.’s internal control over financial reporting as of September 27, 2025, based on criteria established in \nInternal Control – Integrated Framework  issued by the Committee of Sponsoring Organizations of the Treadway Commission \n(2013 framework) (the “COSO criteria”). In our opinion, Apple Inc. (the “Company”) maintained, in all material respects, effective \ninternal control over financial reporting as of September 27, 2025, based on the COSO criteria.\nWe also have audited, in accordance with the standards of the Public Company Accounting Oversight Board (United States) \n(“PCAOB”), the consolidated balance sheets of the Company as of September 27, 2025  and September 28, 2024 , the related"
+      },
+      {
+        "rank": 10,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 10,
+        "distance": 0.37056678866446857,
+        "rrf_score": 0.014285714285714285,
+        "content": "Other non-current liabilities  10,911  10,046 \nFinance leases Other current liabilities  538  144 \nOther non-current liabilities  692  752 \nTotal lease liabilities $ 13,720 $ 12,430 \nApple Inc. | 2025 Form 10-K | 42"
+      }
+    ],
+    "num_chunks_retrieved": 10,
+    "latency_ms": 3278.31,
+    "error": null,
+    "faithfulness": null,
+    "answer_correctness": null,
+    "answer_relevancy": null,
+    "context_precision": null,
+    "context_recall": null,
+    "confidence": null,
+    "answerable_from_context": null,
+    "abstention_correct": null,
+    "unsupported_claims": [],
+    "judge_reasoning": "",
+    "judge_error": "Judge failed after 3 attempts: Error code: 401 - {'error': {'message': 'Incorrect API key provided: gsk_wFxH********************************************dtrG. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}"
+  },
+  {
+    "id": "q_002",
+    "run_timestamp": "2026-12-07T14:33:42.639982",
+    "mode": "doc",
+    "doc_field": "apple_10k_2025",
+    "query_type": "single_hop",
+    "filenames": [
+      "_10-K-2025-As-Filed_removed.pdf"
+    ],
+    "document_ids": [
+      "fa40099a-c13c-4f7f-a8fb-e94bce04753f"
+    ],
+    "question": "What is the internal leadership and culture program mentioned under Human Capital?",
+    "ground_truth_answer": "Apple offers programs through Apple University on leadership, management and influence, as well as Apple culture and values.",
+    "expected_contexts": [
+      "The Company offers programs through Apple University on leadership, management and influence, as well as Apple culture and values."
+    ],
+    "generated_answer": "The internal program is Apple University, which provides training on leadership, management, influence and Apple’s culture and values.\n\n**Sources:** **_10-K-2025-As-Filed_removed.pdf** (Pages: 1, 3, 5, 9, 15)",
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 1,
+        "distance": 0.42243993282318115,
+        "rrf_score": 0.01639344262295082,
+        "content": "sales and operating expenses. The timing of product introductions can also impact the Company’s net sales to its indirect \ndistribution channels as these channels are filled with new inventory following a product launch, and channel inventory of an \nolder product often declines as the launch of a newer product approaches. Net sales can also be affected when consumers and \ndistributors anticipate a product introduction.\nHuman Capital\nThe Company believes that its people play an important role in its success, and strives to attract, develop and retain the best \ntalent. The Company works to create a culture of collaboration, one where people with a broad range of backgrounds and \nperspectives can come together to innovate and do the best work of their lives. The Company is an equal opportunity employer \ncommitted to inclusion and to providing a workplace free of harassment or discrimination. As of September  27, 2025 , the"
+      },
+      {
+        "rank": 2,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 1,
+        "distance": 0.4333933929566497,
+        "rrf_score": 0.016129032258064516,
+        "content": "through Apple University on leadership, management and influence, as well as Apple culture and values. Team members can \nalso take advantage of online classes for business, technical and personal development.\nThe Company believes that open and honest communication among team members, managers and leaders helps create an \nopen, collaborative work environment where everyone can contribute, grow and succeed. Team members are encouraged to \ncome to their managers with questions, feedback or concerns, and the Company conducts surveys that gauge employee \nsentiment in areas like career development, manager performance and inclusion.\nThe Company is committed to the safety and security of its team members everywhere it operates. The Company supports \nemployees with general safety, security and crisis management training, and by putting specific programs in place for those \nworking in potentially high-hazard environments.\nAvailable Information"
+      },
+      {
+        "rank": 3,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 1,
+        "distance": 0.44052357190566005,
+        "rrf_score": 0.015873015873015872,
+        "content": "committed to inclusion and to providing a workplace free of harassment or discrimination. As of September  27, 2025 , the \nCompany had approximately 166,000 full-time equivalent employees.\nThe Company believes that compensation should be competitive and equitable, and offers discretionary cash and equity awards \nto enable employees to share in the Company’s success. The Company recognizes its people are most likely to thrive when they \nhave the resources to meet their needs and the time and support to succeed in their professional and personal lives. In support \nof this, the Company offers a wide variety of benefits for employees around the world, including health, wellness and time away.\nThe Company invests in resources to help its people develop and achieve their career goals. The Company offers programs \nthrough Apple University on leadership, management and influence, as well as Apple culture and values. Team members can"
+      },
+      {
+        "rank": 4,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 5,
+        "distance": 0.4671410322189331,
+        "rrf_score": 0.015625,
+        "content": "highly skilled personnel to execute on its strategic initiatives, and the timely and successful development and market acceptance \nof new products, services and technologies. Success also relies on the Company’s ability to manage the risks associated with \nnew technologies and production ramp-up issues, the effective integration of third-party services and technologies into the \nCompany’s products and services, the availability, delivery and performance of application software or other third-party support \nfor the Company’s products and services, the effective management of manufacturing and other purchase commitments and the \nmanagement of inventory levels in line with anticipated product demand, and the availability of products in appropriate quantities \nand at expected costs to meet anticipated demand. Additionally, quality issues or other defects or deficiencies can adversely"
+      },
+      {
+        "rank": 5,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 15,
+        "distance": 0.5132705553447503,
+        "rrf_score": 0.015384615384615385,
+        "content": "and performing such other procedures as we considered necessary in the circumstances. We believe that our audit provides a \nreasonable basis for our opinion.\nDefinition and Limitations of Internal Control Over Financial Reporting\nA company’s internal control over financial reporting is a process designed to provide reasonable assurance regarding the \nreliability of financial reporting and the preparation of financial statements for external purposes in accordance with generally \naccepted accounting principles. A company’s internal control over financial reporting includes those policies and procedures that \n(1) pertain to the maintenance of records that, in reasonable detail, accurately and fairly reflect the transactions and dispositions \nof the assets of the company; (2)  provide reasonable assurance that transactions are recorded as necessary to permit \npreparation of financial statements in accordance with generally accepted accounting principles, and that receipts and"
+      },
+      {
+        "rank": 6,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 5,
+        "distance": 0.5177492355629572,
+        "rrf_score": 0.015151515151515152,
+        "content": "and at expected costs to meet anticipated demand. Additionally, quality issues or other defects or deficiencies can adversely \naffect the success of new product and service introductions and market acceptance. New products, services and technologies \nmay replace or supersede existing offerings and may produce lower revenues and lower profit margins. The Company may not \nbe able to successfully manage future introductions and transitions of products and services, which can materially adversely \naffect the Company’s business, reputation, results of operations, financial condition and stock price.\nThe Company depends on component and product manufacturing and logistical services provided by outsourcing \npartners, many of which are located outside of the U.S.\nA significant majority of the Company’s manufacturing is performed in whole or in part by outsourcing partners located primarily"
+      },
+      {
+        "rank": 7,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 3,
+        "distance": 0.5198808324265968,
+        "rrf_score": 0.014925373134328358,
+        "content": "The Company’s  business can be impacted by political events, trade and other international disputes, geopolitical \ntensions, conflict, terrorism, natural disasters, public health issues, industrial accidents and other business \ninterruptions.\nPolitical events, trade and other international disputes, geopolitical tensions, conflict, terrorism, natural disasters, public health \nissues, industrial accidents and other business interruptions can have a material adverse effect on the Company and its \ncustomers, employees, suppliers, contract manufacturers, logistics providers, distributors, cellular network carriers and other \nchannel partners.\nThe Company has a large, global business with sales outside the U.S. representing a majority of the Company’s total net sales, \nand the Company believes that it generally benefits from growth in international trade. A significant majority of the Company’s"
+      },
+      {
+        "rank": 8,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 15,
+        "distance": 0.5220733284950256,
+        "rrf_score": 0.014705882352941176,
+        "content": "(“PCAOB”), the consolidated balance sheets of the Company as of September 27, 2025  and September 28, 2024 , the related \nconsolidated statements of operations, comprehensive income, shareholders’ equity and cash flows for each of the three years \nin the period ended September 27, 2025, and the related notes and our report dated October 31, 2025 expressed an unqualified \nopinion thereon.\nBasis for Opinion\nThe Company’s management is responsible for maintaining effective internal control over financial reporting and for its \nassessment of the effectiveness of internal control over financial reporting included in the accompanying Management’s Annual \nReport on Internal Control over Financial Reporting. Our responsibility is to express an opinion on the Company’s internal control \nover financial reporting based on our audit. We are a public accounting firm registered with the PCAOB and are required to be"
+      },
+      {
+        "rank": 9,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 3,
+        "distance": 0.522264303103941,
+        "rrf_score": 0.014492753623188406,
+        "content": "and the Company believes that it generally benefits from growth in international trade. A significant majority of the Company’s \nmanufacturing is performed in whole or in part by outsourcing partners located primarily in China mainland, India, Japan, South \nKorea, Taiwan and Vietnam, in addition to sourcing from partners and facilities located in the U.S. Restrictions on international \ntrade, such as tariffs and other controls on imports or exports of goods, technology or data, can materially adversely affect the \nCompany’s business and supply chain. The impact can be particularly significant if these restrictive measures apply to countries \nand regions where the Company derives a significant portion of its revenues and/or has significant supply chain operations. \nRestrictive measures can increase the cost or limit the availability of the Company’s products and the components and rare"
+      },
+      {
+        "rank": 10,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 9,
+        "distance": 0.5228948877516447,
+        "rrf_score": 0.014285714285714285,
+        "content": "2025 2024\nDeferred tax assets:\nCapitalized research and development $ 15,041 $ 10,739 \nTax credit carryforwards  8,643  8,856 \nAccrued liabilities and other reserves  6,154  6,114 \nDeferred revenue  2,953  3,413 \nLease liabilities  2,577  2,410 \nOther  3,049  3,341 \nTotal deferred tax assets  38,417  34,873 \nLess: Valuation allowance  (10,966)  (8,866) \nTotal deferred tax assets, net  27,451  26,007 \nDeferred tax liabilities:\nDepreciation  3,276  2,551 \nRight-of-use assets  2,300  2,125 \nMinimum tax on foreign earnings  1,217  1,674 \nOther  678  455 \nTotal deferred tax liabilities  7,471  6,805 \nNet deferred tax assets $ 19,980 $ 19,202 \nAs of  September  27, 2025 , the Company had $4.7  billion in foreign tax credit carryforwards in Ireland and $4.0  billion in \nCalifornia R&D credit carryforwards, both of which can be carried forward indefinitely. A valuation allowance has been recorded \nfor the credit carryforwards and a portion of other temporary differences."
+      }
+    ],
+    "num_chunks_retrieved": 10,
+    "latency_ms": 884.88,
+    "error": null,
+    "faithfulness": null,
+    "answer_correctness": null,
+    "answer_relevancy": null,
+    "context_precision": null,
+    "context_recall": null,
+    "confidence": null,
+    "answerable_from_context": null,
+    "abstention_correct": null,
+    "unsupported_claims": [],
+    "judge_reasoning": "",
+    "judge_error": "Judge failed after 3 attempts: Error code: 401 - {'error': {'message': 'Incorrect API key provided: gsk_wFxH********************************************dtrG. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}"
+  },
+  {
+    "id": "q_003",
+    "run_timestamp": "2026-12-07T14:33:45.511677",
+    "mode": "doc",
+    "doc_field": "apple_10k_2025",
+    "query_type": "single_hop",
+    "filenames": [
+      "_10-K-2025-As-Filed_removed.pdf"
+    ],
+    "document_ids": [
+      "fa40099a-c13c-4f7f-a8fb-e94bce04753f"
+    ],
+    "question": "Which countries or regions are listed as primary locations for outsourcing manufacturing partners?",
+    "ground_truth_answer": "Outsourcing partners are located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam, in addition to sourcing from partners and facilities in the U.S.",
+    "expected_contexts": [
+      "A significant majority of the Company's manufacturing is performed in whole or in part by outsourcing partners located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam, in addition to sourcing from partners and facilities located in the U.S."
+    ],
+    "generated_answer": "The primary locations for the Company’s outsourcing manufacturing partners are:\n\n- China mainland  \n- India  \n- Japan  \n- South Korea  \n- Taiwan  \n- Vietnam  \n\n(Additionally, the Company also sources from partners and facilities located in the United States and, to a lesser extent, Europe.).\n\n**Sources:** **_10-K-2025-As-Filed_removed.pdf** (Pages: 2, 3, 5, 6)",
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 5,
+        "distance": 0.2359199068498542,
+        "rrf_score": 0.01639344262295082,
+        "content": "A significant majority of the Company’s manufacturing is performed in whole or in part by outsourcing partners located primarily \nin China mainland, India, Japan, South Korea, Taiwan and Vietnam, in addition to sourcing from partners and facilities located in \nthe U.S . The Company relies on single-source partners in the U.S., Asia and Europe to supply and manufacture many \ncomponents, and on partners primarily located in Asia, for final assembly of substantially all of the Company’s hardware \nproducts. The Company has also outsourced much of its transportation and logistics management. While these arrangements \ncan lower operating costs, they also reduce the Company’s direct control over production and distribution. Such diminished \ncontrol has from time to time had, and may in the future have, an adverse effect on the cost, quality or quantity of products \nmanufactured or services provided, or adversely affect the Company’s flexibility to respond to changing conditions. Although"
+      },
+      {
+        "rank": 2,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 3,
+        "distance": 0.31990752457469995,
+        "rrf_score": 0.016129032258064516,
+        "content": "and the Company believes that it generally benefits from growth in international trade. A significant majority of the Company’s \nmanufacturing is performed in whole or in part by outsourcing partners located primarily in China mainland, India, Japan, South \nKorea, Taiwan and Vietnam, in addition to sourcing from partners and facilities located in the U.S. Restrictions on international \ntrade, such as tariffs and other controls on imports or exports of goods, technology or data, can materially adversely affect the \nCompany’s business and supply chain. The impact can be particularly significant if these restrictive measures apply to countries \nand regions where the Company derives a significant portion of its revenues and/or has significant supply chain operations. \nRestrictive measures can increase the cost or limit the availability of the Company’s products and the components and rare"
+      },
+      {
+        "rank": 3,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 5,
+        "distance": 0.34955358650269364,
+        "rrf_score": 0.015873015873015872,
+        "content": "and at expected costs to meet anticipated demand. Additionally, quality issues or other defects or deficiencies can adversely \naffect the success of new product and service introductions and market acceptance. New products, services and technologies \nmay replace or supersede existing offerings and may produce lower revenues and lower profit margins. The Company may not \nbe able to successfully manage future introductions and transitions of products and services, which can materially adversely \naffect the Company’s business, reputation, results of operations, financial condition and stock price.\nThe Company depends on component and product manufacturing and logistical services provided by outsourcing \npartners, many of which are located outside of the U.S.\nA significant majority of the Company’s manufacturing is performed in whole or in part by outsourcing partners located primarily"
+      },
+      {
+        "rank": 4,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 2,
+        "distance": 0.36827200963544904,
+        "rrf_score": 0.015625,
+        "content": "and Results of Operations” and the consolidated financial statements and accompanying notes in Part II, Item 8, “Financial \nStatements and Supplementary Data” of this Form 10-K.\nMacroeconomic and Industry Risks\nThe Company’s operations and performance depend significantly on global and regional economic conditions and \nadverse economic conditions can materially adversely affect the Company’s business, results of operations, financial \ncondition and stock price.\nThe Company has international operations with sales outside the U.S. representing a majority of the Company’s total net sales. \nIn addition, the Company’s global supply chain is large and complex and a majority of the Company’s supplier facilities, including \nmanufacturing and assembly sites, are located outside the U.S. As a result, the Company’s operations and performance depend \nsignificantly on global and regional economic conditions."
+      },
+      {
+        "rank": 5,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 3,
+        "distance": 0.38955192441367203,
+        "rrf_score": 0.015384615384615385,
+        "content": "consumer spending and negative consumer sentiment for the Company’s products and services, all of which can further \nadversely affect the Company’s business and results of operations. Such restrictions can be announced with little or no advance \nnotice, which can create uncertainty, and the Company may not be able to effectively mitigate any or all adverse impacts from \nsuch measures. Global supply chains can be highly concentrated, and an escalation of geopolitical tensions or conflict could \nresult in significant disruptions. Beginning in the second quarter of 2025, new tariffs were announced on imports to the U.S. \n(“U.S. Tariffs”), including additional tariffs on imports from China, India, Japan, South Korea, Taiwan, Vietnam and the European \nUnion (“EU”), among others. In response, several countries have imposed, or threatened to impose, reciprocal tariffs on imports"
+      },
+      {
+        "rank": 6,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 3,
+        "distance": 0.4160513777794096,
+        "rrf_score": 0.015151515151515152,
+        "content": "The Company’s  business can be impacted by political events, trade and other international disputes, geopolitical \ntensions, conflict, terrorism, natural disasters, public health issues, industrial accidents and other business \ninterruptions.\nPolitical events, trade and other international disputes, geopolitical tensions, conflict, terrorism, natural disasters, public health \nissues, industrial accidents and other business interruptions can have a material adverse effect on the Company and its \ncustomers, employees, suppliers, contract manufacturers, logistics providers, distributors, cellular network carriers and other \nchannel partners.\nThe Company has a large, global business with sales outside the U.S. representing a majority of the Company’s total net sales, \nand the Company believes that it generally benefits from growth in international trade. A significant majority of the Company’s"
+      },
+      {
+        "rank": 7,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 3,
+        "distance": 0.43034454764989205,
+        "rrf_score": 0.014925373134328358,
+        "content": "The Company’s operations are also subject to the risks of industrial accidents at its suppliers and contract manufacturers. While \nthe Company’s suppliers are required to maintain safe working environments and operations, an industrial accident could occur \nand could result in serious injuries or loss of life, disruption to the Company’s business, and harm to the Company’s reputation. \nMajor public health issues, including pandemics such as the COVID-19 pandemic, have adversely affected, and could in the \nfuture materially adversely affect, the Company due to their impact on the global economy and demand for consumer products; \nthe imposition of protective public safety measures, such as stringent employee travel restrictions and limitations on freight \nservices and the movement of products between regions; and disruptions in the Company’s operations, supply chain and sales"
+      },
+      {
+        "rank": 8,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 6,
+        "distance": 0.43312772709892455,
+        "rrf_score": 0.014705882352941176,
+        "content": "Manufacturing purchase obligations cover the Company’s forecasted component and manufacturing  requirements, typically for \nperiods up to 150 days. Because the Company’s markets are volatile, competitive and subject to rapid technology and price \nchanges, there is a risk the Company will forecast incorrectly and order or produce excess or insufficient amounts of components \nor products, or not fully utilize purchase commitments. The Company accrues necessary cancellation fee reserves for orders of \nexcess products and components.\nThe Company relies on access to third-party intellectual property, which may not be available to the Company on \ncommercially reasonable terms, or at all.\nThe Company’s products and services include technology or intellectual property that must be licensed from third parties. In \naddition, because of technological changes in the industries in which the Company currently competes or in the future may"
+      },
+      {
+        "rank": 9,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 5,
+        "distance": 0.43658932665522754,
+        "rrf_score": 0.014492753623188406,
+        "content": "quantities of components and products on commercially reasonable terms, or at all. Such disruptions could occur in the future.\nAdditionally, the Company’s new products often utilize custom components available from only one source. When a component \nor product uses new technologies, initial capacity constraints may exist until the suppliers’ yields have matured or their \nmanufacturing capacities have increased. The Company may not be able to extend or renew agreements for the supply of \ncomponents on similar terms, or at all, and may not be successful in obtaining sufficient quantities from its suppliers in a timely \nmanner, or in identifying and obtaining sufficient quantities from an alternative source. In addition, component suppliers may fail, \nbe subject to consolidation within a particular industry, or decide to concentrate on the production of common components"
+      },
+      {
+        "rank": 10,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 5,
+        "distance": 0.4394017123819408,
+        "rrf_score": 0.014285714285714285,
+        "content": "manufactured or services provided, or adversely affect the Company’s flexibility to respond to changing conditions. Although \narrangements with these partners may contain provisions for product defect expense reimbursement, the Company generally \nremains responsible to the consumer for warranty and out-of-warranty service in the event of product defects and experiences \nunanticipated product defect liabilities from time to time. While the Company relies on its partners to adhere to its supplier code \nof conduct, violations of the supplier code of conduct occur from time to time and can materially adversely affect the Company’s \nbusiness, reputation, results of operations, financial condition and stock price.\nChanges or additions to the Company’s supply chain require considerable time and resources and involve significant risks and \nuncertainties, including exposure to additional regulatory and operational risks."
+      }
+    ],
+    "num_chunks_retrieved": 10,
+    "latency_ms": 863.19,
+    "error": null,
+    "faithfulness": null,
+    "answer_correctness": null,
+    "answer_relevancy": null,
+    "context_precision": null,
+    "context_recall": null,
+    "confidence": null,
+    "answerable_from_context": null,
+    "abstention_correct": null,
+    "unsupported_claims": [],
+    "judge_reasoning": "",
+    "judge_error": "Judge failed after 3 attempts: Error code: 401 - {'error': {'message': 'Incorrect API key provided: gsk_wFxH********************************************dtrG. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}"
+  },
+  {
+    "id": "q_004",
+    "run_timestamp": "2026-12-07T14:33:53.476321",
+    "mode": "doc",
+    "doc_field": "apple_10k_2025",
+    "query_type": "single_hop",
+    "filenames": [
+      "_10-K-2025-As-Filed_removed.pdf"
+    ],
+    "document_ids": [
+      "fa40099a-c13c-4f7f-a8fb-e94bce04753f"
+    ],
+    "question": "What was Apple's effective tax rate in 2025, 2024, and 2023?",
+    "ground_truth_answer": "The effective tax rate was 15.6% in 2025, 24.1% in 2024, and 14.7% in 2023.",
+    "expected_contexts": [
+      "Effective tax rate: 15.6% (2025), 24.1% (2024), 14.7% (2023)."
+    ],
+    "generated_answer": "Apple’s effective tax rate was 15.6 % for 2025, 24.1 % for 2024, and 14.7 % for 2023.\n\n**Sources:** **_10-K-2025-As-Filed_removed.pdf** (Pages: 8, 9, 11, 12, 13, 14)",
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 8,
+        "distance": 0.23468211110617054,
+        "rrf_score": 0.01639344262295082,
+        "content": "Foreign:\nCurrent  8,891  25,483  8,750 \nDeferred  604  347  669 \nTotal  9,495  25,830  9,419 \nProvision for income taxes $ 20,719 $ 29,749 $ 16,741 \nForeign pretax earnings were $82.0 billion, $77.3 billion and $72.9 billion in 2025, 2024 and 2023, respectively.\nApple Inc. | 2025 Form 10-K | 40"
+      },
+      {
+        "rank": 2,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 9,
+        "distance": 0.28233273520068614,
+        "rrf_score": 0.016129032258064516,
+        "content": "for the credit carryforwards and a portion of other temporary differences.\nApple Inc. | 2025 Form 10-K | 41"
+      },
+      {
+        "rank": 3,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 12,
+        "distance": 0.2908406430983914,
+        "rrf_score": 0.015873015873015872,
+        "content": "2026 $ 12,393 \n2027  10,078 \n2028  9,300 \n2029  5,235 \n2030  4,972 \nThereafter  49,303 \nTotal term debt principal $ 91,281 \nAs of September 27, 2025 and September 28, 2024, the fair value of the Company’s Notes, based on Level 2 inputs, was $80.4 \nbillion and $88.4 billion, respectively.\nNote 10 – Shareholders’ Equity\nShare Repurchase Program\nDuring 2025, the Company repurchased 402 million  shares of its common st ock for  $89.3 billion . The Company’s share \nrepurchase programs do not obligate the Company to acquire a minimum amount of shares. Under the programs, shares may be \nrepurchased in privately negotiated or open market transactions, including under plans complying with Rule 10b5-1 under the \nExchange Act.\nApple Inc. | 2025 Form 10-K | 44"
+      },
+      {
+        "rank": 4,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 13,
+        "distance": 0.2976217447293832,
+        "rrf_score": 0.015625,
+        "content": "Share-Based Compensation\nThe following table shows share-based compensation expense and the related income tax benefit included in the Consolidated \nStatements of Operations for 2025, 2024 and 2023 (in millions):\n2025 2024 2023\nShare-based compensation expense $ 12,863 $ 11,688 $ 10,833 \nIncome tax benefit related to share-based compensation expense $ (3,602) $ (3,350) $ (3,421) \nAs of September 27, 2025, the total unrecognized compensation cost related to outstanding RSUs was $21.8 billion, which the \nCompany expects to recognize over a weighted-average period of 2.5 years.\nApple Inc. | 2025 Form 10-K | 45"
+      },
+      {
+        "rank": 5,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 11,
+        "distance": 0.3069451634255137,
+        "rrf_score": 0.015384615384615385,
+        "content": "respectively, with maturities generally less than nine months. The weighted-average interest rate of the Company’s commercial \npaper was 4.19% and 5.00% as of September 27, 2025  and September 28, 2024 , respectively. The following table provides a \nsummary of cash flows associated with commercial paper for 2025, 2024 and 2023 (in millions):\n2025 2024 2023\nMaturities 90 days or less:\nProceeds from/(Repayments of) commercial paper, net $ (5,820) $ 3,960 $ (1,333) \nMaturities greater than 90 days:\nProceeds from commercial paper  5,836  —  — \nRepayments of commercial paper  (2,048)  —  (2,645) \nProceeds from/(Repayments of) commercial paper, net  3,788  —  (2,645) \nTotal proceeds from/(repayments of) commercial paper, net $ (2,032) $ 3,960 $ (3,978) \nApple Inc. | 2025 Form 10-K | 43"
+      },
+      {
+        "rank": 6,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 13,
+        "distance": 0.3070359000010371,
+        "rrf_score": 0.015151515151515152,
+        "content": "Shares of Common Stock\nThe following table shows the changes in shares of common stock for 2025, 2024 and 2023 (in thousands):\n2025 2024 2023\nCommon stock outstanding, beginning balances  15,116,786  15,550,061  15,943,425 \nCommon stock repurchased  (401,672)  (499,372)  (471,419) \nCommon stock issued, net of shares withheld for employee taxes  58,146  66,097  78,055 \nCommon stock outstanding, ending balances  14,773,260  15,116,786  15,550,061 \nNote 11 – Share-Based Compensation\n2022 Employee Stock Plan\nThe Apple Inc. 2022 Employee Stock Plan (“2022 Plan”) is a shareholder-approved plan that provides for broad-based equity \ngrants to employees, including executive officers, and permits the granting of RSUs, stock grants, performance-based awards, \nstock options and stock appreciation rights. RSUs granted under the 2022 Plan generally vest over four years , based on \ncontinued employment, and are settled upon vesting in shares of the Company’s common stock on a one-for-one basis. All"
+      },
+      {
+        "rank": 7,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 9,
+        "distance": 0.3145392349636901,
+        "rrf_score": 0.014925373134328358,
+        "content": "A reconciliation of the provision for income taxes to the amount computed by applying the statutory federal income tax rate ( 21% \nin 2025, 2024 and 2023) to income before provision for income taxes for 2025, 2024 and 2023 is as follows (dollars in millions):\n2025 2024 2023\nComputed expected tax $ 27,873 $ 25,932 $ 23,885 \nEarnings of foreign subsidiaries  (8,120)  (5,311)  (5,744) \nChange in valuation allowance  2,091  —  — \nResearch and development credit, net  (1,049)  (1,397)  (1,212) \nImpact of the State Aid Decision  (486)  10,246  — \nOther  410  279  (188) \nProvision for income taxes $ 20,719 $ 29,749 $ 16,741 \nEffective tax rate  15.6%  24.1%  14.7% \nDeferred Tax Assets and Liabilities\nAs of September  27, 2025 and September  28, 2024, the significant components of the Company’s deferred tax assets and \nliabilities were as follows (in millions):\n2025 2024\nDeferred tax assets:\nCapitalized research and development $ 15,041 $ 10,739 \nTax credit carryforwards  8,643  8,856"
+      },
+      {
+        "rank": 8,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 8,
+        "distance": 0.32195313703734374,
+        "rrf_score": 0.014705882352941176,
+        "content": "announced that it had set aside the 2020 judgment of the General Court and confirmed the Commission’s 2016 State Aid \nDecision. As a result, during the fourth quarter of 2024 the Company recorded a one-time income tax charge of $10.2 billion, net, \nwhich represented $15.8 billion payable to Ireland via release of amounts held in escrow, partially offset by a U.S. foreign tax \ncredit of $4.8 billion and a decrease in unrecognized tax benefits of $823 million.\nProvision for Income Taxes and Effective Tax Rate\nThe provision for income taxes for 2025, 2024 and 2023, consisted of the following (in millions):\n2025 2024 2023\nFederal:\nCurrent $ 11,487 $ 5,571 $ 9,445 \nDeferred  (1,804)  (3,080)  (3,644) \nTotal  9,683  2,491  5,801 \nState:\nCurrent  1,680  1,726  1,570 \nDeferred  (139)  (298)  (49) \nTotal  1,541  1,428  1,521 \nForeign:\nCurrent  8,891  25,483  8,750 \nDeferred  604  347  669 \nTotal  9,495  25,830  9,419 \nProvision for income taxes $ 20,719 $ 29,749 $ 16,741"
+      },
+      {
+        "rank": 9,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 14,
+        "distance": 0.32219493289544543,
+        "rrf_score": 0.014492753623188406,
+        "content": "Report of Independent Registered Public Accounting Firm\nTo the Shareholders and the Board of Directors of Apple Inc.\nOpinion on the Financial Statements\nWe have audited the accompanying consolidated balance sheets of Apple Inc. ( the “Company”) as of September 27, 2025 and \nSeptember 28, 2024, the related consolidated statements of operations, comprehensive income, shareholders’ equity and cash \nflows for each of the three years in the period ended September 27, 2025, and the related notes (collectively referred to as the \n“financial statements”). In our opinion, the financial statements present fairly, in all material respects, the financial position of the \nCompany at September 27, 2025  and September 28, 2024 , and the results of its operations and its cash flows for each of the \nthree years in the period ended September 27, 2025, in conformity with U.S. generally accepted accounting principles (“GAAP”)."
+      },
+      {
+        "rank": 10,
+        "document_id": "fa40099a-c13c-4f7f-a8fb-e94bce04753f",
+        "source": "_10-K-2025-As-Filed_removed.pdf",
+        "page_number": 9,
+        "distance": 0.32975137233733653,
+        "rrf_score": 0.014285714285714285,
+        "content": "2025 2024\nDeferred tax assets:\nCapitalized research and development $ 15,041 $ 10,739 \nTax credit carryforwards  8,643  8,856 \nAccrued liabilities and other reserves  6,154  6,114 \nDeferred revenue  2,953  3,413 \nLease liabilities  2,577  2,410 \nOther  3,049  3,341 \nTotal deferred tax assets  38,417  34,873 \nLess: Valuation allowance  (10,966)  (8,866) \nTotal deferred tax assets, net  27,451  26,007 \nDeferred tax liabilities:\nDepreciation  3,276  2,551 \nRight-of-use assets  2,300  2,125 \nMinimum tax on foreign earnings  1,217  1,674 \nOther  678  455 \nTotal deferred tax liabilities  7,471  6,805 \nNet deferred tax assets $ 19,980 $ 19,202 \nAs of  September  27, 2025 , the Company had $4.7  billion in foreign tax credit carryforwards in Ireland and $4.0  billion in \nCalifornia R&D credit carryforwards, both of which can be carried forward indefinitely. A valuation allowance has been recorded \nfor the credit carryforwards and a portion of other temporary differences."
+      }
+    ],
+    "num_chunks_retrieved": 10,
+    "latency_ms": 5943.98,
+    "error": null,
+    "faithfulness": null,
+    "answer_correctness": null,
+    "answer_relevancy": null,
+    "context_precision": null,
+    "context_recall": null,
+    "confidence": null,
+    "answerable_from_context": null,
+    "abstention_correct": null,
+    "unsupported_claims": [],
+    "judge_reasoning": "",
+    "judge_error": "Judge failed after 3 attempts: Error code: 401 - {'error': {'message': 'Incorrect API key provided: gsk_wFxH********************************************dtrG. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}"
+  }
+]

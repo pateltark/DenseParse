@@ -10,3 +10,13 @@ chroma_db/
 Dockerfile
 docker-compose.yml
 frontend/Dockerfile
+]eval_results_20261207_143336.json
+eval_results_20261207_145036.json
+eval_results.csv
+eval_results.json
+questions_act.json
+questions.json
+rag_judge_input_all_60_rows.json
+rag_judge_input_combined.json
+combined_chunks.json
+eval_results_20261207_143336.json

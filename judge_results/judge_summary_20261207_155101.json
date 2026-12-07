@@ -1,0 +1,85 @@
+{
+  "created_at": "2026-12-07T16:09:13.535068",
+  "input_file": "rag_judge_input_combined.json",
+  "golden_file": null,
+  "judge_model": "openai/gpt-oss-120b",
+  "provider": "groq",
+  "total_records": 40,
+  "summary": {
+    "overall": {
+      "faithfulness": 0.9077,
+      "answer_correctness": 0.859,
+      "answer_relevancy": 0.8975,
+      "context_precision": 0.337,
+      "context_recall": 0.8972,
+      "question_count": 40,
+      "judge_error_count": 0
+    },
+    "by_document": {
+      "activation_functions_survey": {
+        "faithfulness": 0.73,
+        "answer_correctness": 0.6,
+        "answer_relevancy": 0.69,
+        "context_precision": 0.303,
+        "context_recall": 0.7667,
+        "question_count": 10,
+        "judge_error_count": 0
+      },
+      "apple_10k_2025": {
+        "faithfulness": 0.986,
+        "answer_correctness": 0.971,
+        "answer_relevancy": 1.0,
+        "context_precision": 0.335,
+        "context_recall": 0.9722,
+        "question_count": 10,
+        "judge_error_count": 0
+      },
+      "correspondent_account_kyc_toolkit": {
+        "faithfulness": 0.9575,
+        "answer_correctness": 0.9325,
+        "answer_relevancy": 0.95,
+        "context_precision": 0.355,
+        "context_recall": 0.925,
+        "question_count": 20,
+        "judge_error_count": 0
+      }
+    },
+    "by_query_type": {
+      "multi_hop": {
+        "faithfulness": 0.8456,
+        "answer_correctness": 0.8122,
+        "answer_relevancy": 0.8889,
+        "context_precision": 0.4889,
+        "context_recall": 0.9667,
+        "question_count": 9,
+        "judge_error_count": 0
+      },
+      "single_hop": {
+        "faithfulness": 0.9148,
+        "answer_correctness": 0.8537,
+        "answer_relevancy": 0.8852,
+        "context_precision": 0.3289,
+        "context_recall": 0.8741,
+        "question_count": 27,
+        "judge_error_count": 0
+      },
+      "unanswerable": {
+        "faithfulness": 1.0,
+        "answer_correctness": 1.0,
+        "answer_relevancy": 1.0,
+        "context_precision": 0.05,
+        "context_recall": null,
+        "question_count": 4,
+        "judge_error_count": 0
+      }
+    },
+    "unanswerable": {
+      "question_count": 4,
+      "abstention_accuracy": 1.0,
+      "false_answer_count": 0
+    },
+    "answerable": {
+      "question_count": 36
+    }
+  }
+}

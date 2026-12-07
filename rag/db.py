@@ -559,12 +559,38 @@ def related_chunks_per_doc(
                     k_per_doc
                 )
             )
+            # rows = cursor.fetchall()
+            # print(
+            #     f"[DB] related_chunks_per_doc: similarity search retrieved "
+            #     f"{len(rows)} chunks for doc {str(doc_id)[:8]}",
+            #     flush=True,
+            # )
+            # results.append(rows)
+
             rows = cursor.fetchall()
-            print(
-                f"[DB] related_chunks_per_doc: similarity search retrieved "
-                f"{len(rows)} chunks for doc {str(doc_id)[:8]}",
-                flush=True,
-            )
+
+            print("\n" + "=" * 80, flush=True)
+            print(f"DOCUMENT ID: {doc_id}", flush=True)
+            print(f"RETRIEVED CHUNKS: {len(rows)}", flush=True)
+            print("=" * 80, flush=True)
+
+            for i, row in enumerate(rows, 1):
+                content = row[0]
+                document_id = row[1]
+                filename = row[2]
+                page_number = row[3]
+                distance = row[4]
+                rrf_score = row[5]
+
+                print(f"\n[CHUNK {i}]", flush=True)
+                print(f"Filename: {filename}", flush=True)
+                print(f"Page: {page_number}", flush=True)
+                print(f"Distance: {distance:.4f}", flush=True)
+                print(f"RRF Score: {rrf_score:.6f}", flush=True)
+                print("\nCONTENT:", flush=True)
+                print(content, flush=True)
+                print("-" * 80, flush=True)
+
             results.append(rows)
 
     return results
